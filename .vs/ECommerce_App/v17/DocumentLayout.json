@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|c:\\users\\rushabh\\source\\repos\\ecommerce_app\\ecommerce_app\\allproducts.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\allproducts.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\user.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\user.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\user.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\user.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\allproducts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\allproducts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\placeorder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\placeorder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ecommerce_app\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1163C8C-443D-4A14-BC68-2050AE27A948}|ECommerce_App\\ECommerce_App.csproj|solutionrelative:ecommerce_app\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AllProducts.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\AllProducts.aspx.cs",
+              "RelativeDocumentMoniker": "ECommerce_App\\AllProducts.aspx.cs",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\AllProducts.aspx.cs",
+              "RelativeToolTip": "ECommerce_App\\AllProducts.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA4wEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T04:33:01.986Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.Master.cs",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\User.Master.cs",
+              "RelativeDocumentMoniker": "ECommerce_App\\User.Master.cs",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\User.Master.cs",
+              "RelativeToolTip": "ECommerce_App\\User.Master.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:08:49.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.Master",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\User.Master",
+              "RelativeDocumentMoniker": "ECommerce_App\\User.Master",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\User.Master",
+              "RelativeToolTip": "ECommerce_App\\User.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-16T06:27:28.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AllProducts.aspx",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\AllProducts.aspx",
+              "RelativeDocumentMoniker": "ECommerce_App\\AllProducts.aspx",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\AllProducts.aspx",
+              "RelativeToolTip": "ECommerce_App\\AllProducts.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-16T05:55:51.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\Login.aspx",
+              "RelativeDocumentMoniker": "ECommerce_App\\Login.aspx",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\Login.aspx",
+              "RelativeToolTip": "ECommerce_App\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-16T05:34:52.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlaceOrder.aspx",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\PlaceOrder.aspx",
+              "RelativeDocumentMoniker": "ECommerce_App\\PlaceOrder.aspx",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\PlaceOrder.aspx",
+              "RelativeToolTip": "ECommerce_App\\PlaceOrder.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-16T04:05:44.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cart.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\Cart.aspx.cs",
+              "RelativeDocumentMoniker": "ECommerce_App\\Cart.aspx.cs",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\Cart.aspx.cs",
+              "RelativeToolTip": "ECommerce_App\\Cart.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T03:55:41.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cart.aspx",
+              "DocumentMoniker": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\Cart.aspx",
+              "RelativeDocumentMoniker": "ECommerce_App\\Cart.aspx",
+              "ToolTip": "C:\\Users\\rushabh\\source\\repos\\ECommerce_App\\ECommerce_App\\Cart.aspx",
+              "RelativeToolTip": "ECommerce_App\\Cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-16T03:46:25.689Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

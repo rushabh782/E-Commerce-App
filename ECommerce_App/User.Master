@@ -1,0 +1,93 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="User.master.cs" Inherits="ECommerce_App.User" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>
+            <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    </title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+</head>
+<body>
+        <form id="form1" runat="server">
+        <div>
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#007bff;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">E-Commerce App</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="AllProducts.aspx">All Products</a>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Order History</a>
+           </li>
+        <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+       data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        Hello, <asp:Label ID="Label1" runat="server" Text=""></asp:Label>
+    </a>
+    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+        <a href="DeleteAccount.aspx" class="dropdown-item">Delete Account</a>
+        <a href="" data-toggle="modal" data-target="#exampleModal" class="dropdown-item">Change Profile</a>
+        <asp:Button ID="Button1" runat="server" CssClass="dropdown-item" Text="Logout" OnClick="Button1_Click" />
+    </div>
+</li>
+
+                  <a class="nav-link" href="Cart.aspx"><i class="fa fa-cart-plus" style="color:white;font-size:30px"></i></a>
+                  <div style="padding:3px;border:2px solid white;border-radius:50%;position:relative;right:10px;top:20px">
+                      <asp:Label style="color:white" ID="Label2" runat="server" Text="Label"></asp:Label>
+                  </div>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Change Profile</h1>
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+
+  <div class="form-group">
+    <label for="exampleInputEmail1">Profile</label>
+      <asp:FileUpload class="form-control" ID="FileUpload1" runat="server" />
+  </div>
+
+          <asp:Button ID="Button2" class="btn btn-info" runat="server" Text="Change" OnClick="Button2_Click" />
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </form>
+</body>
+</html>
